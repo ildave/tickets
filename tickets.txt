@@ -92,3 +92,4 @@ IMG_6016.jpg=Sunn O))), AudioDrome, Moncalieri, 2025
 IMG_6017.png=Gazebo Penguins, Spazio 211, Torino, 2026
 IMG_6018.jpg=Subsonica, OGR, 2026
 IMG_6019.jpg=God Is An Austronaut, Audiodrome, Moncalieri, 2026
+IMG_6020.jpg=Foo Fighters, Idles, Fat Dog, I-Days, Ippodromo la La Maura, Milano, 2026
