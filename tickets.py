@@ -1,20 +1,22 @@
 from os import listdir
 from os.path import isfile, join
 
-def write_container(f, i):
+def write_container(f, i, file):
+    print("container", f, i, file)
     f.write('<div class="container">')
     f.write('<img src="tickets/'+file+'" alt="'+file+'" class="image" id="image'+str(i)+'">')
     f.write('<div class="caption">'+dida[file]+'</div>')
     f.write('</div>')
 
 def write_modal(f, i):
+    print("modal", f, i)
     f.write('<div id="myModal'+str(i)+'" class="modal">')
     f.write('<span class="close">&times;</span>')
     f.write('<img class="modal-content" id="imgModal'+str(i)+'">')
     f.write('</div>')
 
 path = "./tickets"
-onlyfiles = [f for f in listdir(path) if isfile(join(path, f))]
+onlyfiles = [f for f in sorted(listdir(path)) if isfile(join(path, f))]
 
 dida = {}
 
@@ -121,7 +123,7 @@ with open("tickets.html", 'w') as f:
 ''') 
 
     for file in onlyfiles:
-        write_container(f, i)
+        write_container(f, i, file)
         i = i + 1
     f.write("</div>") #chiudo .father
     i = 1;
