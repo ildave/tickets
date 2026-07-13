@@ -22,6 +22,7 @@ with open('tickets.txt', 'r') as f:
     for line in f:
         n, d = line.split("=")
         dida[n] = d.rstrip()
+        print(n, d)
 
 with open("tickets.html", 'w') as f:
     i = 1
@@ -153,3 +154,5 @@ with open("tickets.html", 'w') as f:
         });
     </script>''')
     f.write('</body></html>')
+
+    print("File scritto")
