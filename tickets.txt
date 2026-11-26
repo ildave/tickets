@@ -94,3 +94,4 @@ IMG_6018.jpg=Subsonica, OGR, 2026
 IMG_6019.jpg=God Is An Austronaut, Audiodrome, Moncalieri, 2026
 IMG_6020.jpg=Foo Fighters, Idles, Fat Dog, I-Days, Ippodromo la La Maura, Milano, 2026
 IMG_6021.jpg=Litfiba, Asti, 2026
+IMG_6265.jpg=Vinicio Capossela, Teatro Colosseo, Torino, 2026
